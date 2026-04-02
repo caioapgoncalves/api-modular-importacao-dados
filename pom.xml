@@ -11,6 +11,7 @@
     <modules>
         <module>projUsuario</module>
         <module>projPlanilha</module>
+        <module>projImportData</module>
     </modules>
 
     <properties>
